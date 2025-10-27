@@ -3,33 +3,43 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="DataBindings.ElementoXAML.MainPage">
 
-  <VerticalStackLayout>
+    <VerticalStackLayout>
         <Border
-          Stroke="Gray"
-          Margin="16"
-          Padding="16">
-        <VerticalStackLayout>
+            Stroke="Gray"
+            Margin="8,0"
+            Padding="16">
+            <VerticalStackLayout>
                 <Label
-              Text="Escriba un texto"/>
+                    Text="Escriba un texto;"/>
                 <Entry
-                  BackgroundColor="LightGray"
-                    
-                    x:Name="TextEntry"/>
-        </VerticalStackLayout>
-        </Border>
-        <VerticalStackLayout
-            Margin="16"
-            Padding="16"/>
-        <Label
-          Text="Aqui solo se ve lo que está escribiendo"/>
-        <Label
-          Text="{Binding Source={x:Reference TextEntry}, Path=Text}"
-          Padding="0,16"
-          HorizontalOptions="Center"
-          FontAttributes="Italic"/>
+                    x:Name="TextEntry"
+                    BackgroundColor="LightGray"/>
 
+            </VerticalStackLayout>
+
+
+        </Border>
+
+
+
+        <VerticalStackLayout
+        Margin="16"
+            Padding="16">
+            <Label
+                Text="Aquí se ve lo que se está escribiendo"/>
+            <Label
+                Text="{Binding Source={x:Reference TextEntry}, Path=Text}"
+                Padding="0,16"
+                HorizontalOptions="Center"
+                FontAttributes="Italic"/>
+        </VerticalStackLayout>
 
     </VerticalStackLayout>
+
+
+
+
+
 
 
 </ContentPage>
