@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBindings.ElementoXAML",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBindings.ObjetoDeDatos", "DataBindings.ObjetoDeDatos\DataBindings.ObjetoDeDatos.csproj", "{308F6E69-1FB0-4A0F-998F-3C0A6533CDC9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBindings.Coleccion", "DataBindings.Coleccion\DataBindings.Coleccion.csproj", "{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,11 @@ Global
 		{308F6E69-1FB0-4A0F-998F-3C0A6533CDC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{308F6E69-1FB0-4A0F-998F-3C0A6533CDC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{308F6E69-1FB0-4A0F-998F-3C0A6533CDC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF87C1F9-D768-4C39-B9D0-0CA42FF70770}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
