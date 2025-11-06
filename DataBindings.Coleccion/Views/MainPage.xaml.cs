@@ -1,5 +1,6 @@
 
 using DataBindings.Coleccion.Models;
+using Microsoft.Maui.Platform;
 
 namespace DataBindings.Coleccion.Views;
 
@@ -105,10 +106,7 @@ public partial class MainPage : ContentPage
 			ActualizaCamposDeEntrada();
 		}
 	}
-	private void OnSelectedOrigenesListView(object sender, SelectedItemChangedEventArgs e)
-	{
-		ActualizaCamposDeEntrada();
-	}
+	
 
 
 
@@ -127,5 +125,8 @@ public partial class MainPage : ContentPage
 		}
 	}
 
+    private void OrigenesListView_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        ActualizaCamposDeEntrada();
+    }
 }
-  

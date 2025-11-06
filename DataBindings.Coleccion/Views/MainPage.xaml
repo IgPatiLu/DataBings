@@ -34,13 +34,15 @@
                 BorderWidth="1"
                 Clicked="OnRemoveButtonClicked"/>
         </Grid>
-        <ListView
+        <CollectionView
             Grid.Row="1"
             BackgroundColor="Beige"
+            SelectionMode="Single"
             x:Name="OrigenesListView"
-            ItemSelected="OnSelectedOrigenesListView">
-            
-        </ListView>
+            EmptyView="No se ha agregado ningún origen del paquete:("
+            SelectionChanged="OrigenesListView_SelectionChanged">
+
+        </CollectionView>
         <Grid
             Grid.Row="2"
             RowDefinitions="Auto,Auto"
