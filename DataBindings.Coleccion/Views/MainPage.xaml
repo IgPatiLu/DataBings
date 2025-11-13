@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:Local="clr-namespace:DataBindings.Coleccion.Views"
+             xmlns:models=" clr-namespace:DataBindings.Coleccion.Models"
+             x:DataType="Local:MainPage"
              x:Class="DataBindings.Coleccion.Views.MainPage"
              Title="MainPage"
-             Background="#f0f0f0">
+             Background="White">
     <Grid
         RowDefinitions="Auto,*,Auto"
         Padding="16"
@@ -37,12 +40,43 @@
         <CollectionView
             Grid.Row="1"
             BackgroundColor="Beige"
+            ItemsSource="{Binding Path=Origenes}"
             SelectionMode="Single"
-            x:Name="OrigenesListView"
             EmptyView="No se ha agregado ningún origen del paquete:("
-            SelectionChanged="OrigenesListView_SelectionChanged">
+            SelectedItems="{Binding OrigenSeleccionado}"
+            SelectionChanged="OnSelectedOrigenesListView">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="{x:Type models:OrigenDelPaquete}">
+                    <Grid
+                        Padding="4"
+                        BackgroundColor="MistyRose"
+                        RowDefinitions="Auto, *"
+                        ColumnDefinitions="Auto,Auto">
+                        <CheckBox
+                            Grid.RowSpan="2"
+                            IsChecked="{Binding EstaHabilitado}"
+                            VerticalOptions="Center"/>
+                        <Label
+                            Grid.Column="1"
+                            Text="{Binding Nombre}"/>
+                        <Label
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Text="{Binding Origen}"/>
+
+
+
+                    </Grid>
+
+
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+
 
         </CollectionView>
+        
         <Grid
             Grid.Row="2"
             RowDefinitions="Auto,Auto"
@@ -53,18 +87,18 @@
                 Text="Nombre:"
                 VerticalOptions="Center"/>
             <Entry
+                Text="{Binding Path=NombreDelOrigen}"
                 Grid.Column="1"
-                BackgroundColor="White"
-                x:Name="NombreEntry"/>
+                BackgroundColor="White"/>
             <Label
                 Grid.Row="1"
                 Text="Origen"
                 VerticalOptions="Center"/>
             <Entry
+                Text="{Binding Path=RutaDelOrigen}"
                 Grid.Row="1"
                 Grid.Column="1"
-                BackgroundColor="White"
-                x:Name="OrigenEntry"/>
+                BackgroundColor="White"/>
 
             <Button
                 Grid.Row="1"
